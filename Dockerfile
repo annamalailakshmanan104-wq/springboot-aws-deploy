@@ -1,4 +1,4 @@
-FROM eclipse-temurin:17-jdk
+FROM --platform=linux/amd64 eclipse-temurin:17-jdk
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends curl \
